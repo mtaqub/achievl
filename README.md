@@ -3,6 +3,12 @@
 Turn your day into achievements: daily quests, food and water tracking, barcode
 lookup, console-era themes and a Lock Screen tracker. Built with Expo (React Native).
 
+A breathing helper guides box, 4-7-8, even and double-sigh breathing for one, three or
+five minutes. Wisp, an original floating companion, opens its shell plates as you breathe
+in and folds them back as you breathe out; a finished session can tick off the
+"Breathing Break" or "Meditate" quest. The screen stays awake during a session, and the
+float and spin stop when the phone asks for reduced motion.
+
 It also has an arcade, paid for by play: crate keys come from achievement points and
 loot boxes from levels and milestones. Crates spin a reel of weapon finishes (real-world
 model names, original finishes); loot boxes hold titles, emblems, banners and stickers.

@@ -136,6 +136,16 @@ export default function Dashboard() {
         />
       </Panel>
 
+      <Panel>
+        <Row
+          icon="weather-windy"
+          title="Take a breath"
+          subtitle="A few guided minutes with Wisp, your breathing companion."
+          onPress={() => router.push('/breathe')}
+          right={<Icon name="chevron-right" size={24} color={colors.textDim} />}
+        />
+      </Panel>
+
       <Panel title="Unlocked today" icon="trophy">
         {unlocked.length === 0 ? (
           <Txt color="dim">Nothing yet. Clear a quest and it shows up here as an achievement.</Txt>

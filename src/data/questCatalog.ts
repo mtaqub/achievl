@@ -91,6 +91,7 @@ export const QUEST_CATALOG: QuestTemplate[] = [
   t('practice', 'mind', 'Practice a Skill', 'Instrument, language, art — put in the reps.', 'music', 20, 'INT'),
   t('journal', 'mind', 'Write in a Journal', 'A few honest lines about today.', 'notebook-edit', 10, 'INT', 'evening'),
   t('meditate', 'mind', 'Meditate', 'Ten quiet minutes.', 'meditation', 15, 'WIL', 'morning'),
+  t('breathe', 'mind', 'Breathing Break', 'A guided breathing session with Wisp.', 'weather-windy', 10, 'VIT'),
   t('plan', 'mind', 'Plan Tomorrow', 'Write down the three things that matter most.', 'calendar-check', 10, 'WIL', 'evening'),
   t('inbox', 'mind', 'Inbox Zero', 'Clear or sort every unread message.', 'email-check', 15, 'WIL'),
   t('nophone', 'mind', 'No Phone First Hour', 'Stay off your phone for the first hour awake.', 'cellphone-off', 20, 'WIL', 'morning'),
