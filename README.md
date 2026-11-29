@@ -8,6 +8,16 @@ loot boxes from levels and milestones. Crates spin a reel of weapon finishes (re
 model names, original finishes); loot boxes hold titles, emblems, banners and stickers.
 The odds are posted on each screen and tested in `src/arcade/__tests__`.
 
+There is also a weekly banner: pulls cost tickets and give relics in three star tiers,
+with the usual pull-game rules — pity that guarantees a five-star by pull 75, a 50/50
+on the featured relic that becomes a promise when lost, a four-star in every ten, and
+sparks that buy the featured relic outright. Tickets come from three minigames (skill
+stop, pair up, echo grid), a free daily ticket and shards; they cannot be bought.
+
+The trading post lists crate items for shards with a 10% fee. With no server, the other
+side of every trade is a set of house traders simulated on the device; the screen says
+so. Trading between real players needs an online service.
+
 Purchases are designed but not connected: the products are listed in
 `src/arcade/premium.ts`, and `src/services/purchases.ts` refuses every purchase until a
 billing library and store products exist.

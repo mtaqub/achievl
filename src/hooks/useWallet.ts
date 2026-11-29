@@ -16,6 +16,7 @@ export function useWallet() {
     keys: keysLeft(arcade, earnedKeys),
     boxes: boxesLeft(arcade, earnedBoxes),
     shards: arcade.shards,
+    tickets: arcade.tickets,
     plus: arcade.plus,
   };
 }

@@ -13,6 +13,7 @@ import { Screen } from '@/components/Screen';
 import { Txt } from '@/components/Txt';
 import { useClock } from '@/hooks/useClock';
 import { useWallet } from '@/hooks/useWallet';
+import { bannerFor } from '@/arcade/gacha';
 import { useArcade } from '@/store/useArcade';
 import { useTheme } from '@/theme/ThemeProvider';
 
@@ -101,6 +102,26 @@ export default function Arcade() {
         ))}
       </Panel>
 
+      <Panel title="Banner" icon="star-shooting">
+        <Row
+          icon="ticket-confirmation"
+          iconColor={colors.gold}
+          title={`This week: ${bannerFor(today).featured.name}`}
+          subtitle={`${wallet.tickets} ${wallet.tickets === 1 ? 'ticket' : 'tickets'} · pity, a featured relic and ten-pulls.`}
+          onPress={() => router.push('/banner')}
+          right={chevron}
+          accessibilityLabel="Open the banner"
+        />
+        <Divider />
+        <Row
+          icon="controller-classic"
+          title="Minigames"
+          subtitle="Three quick games that pay banner tickets every day."
+          onPress={() => router.push('/minigames')}
+          right={chevron}
+        />
+      </Panel>
+
       <Panel title="Loot box" icon="gift">
         <Row
           icon="gift"
@@ -118,6 +139,14 @@ export default function Arcade() {
           title="Inventory"
           subtitle={`${data.inventory.length} ${data.inventory.length === 1 ? 'item' : 'items'} from ${data.cratesOpened} crates`}
           onPress={() => router.push('/inventory')}
+          right={chevron}
+        />
+        <Divider />
+        <Row
+          icon="forum"
+          title="Trading post"
+          subtitle={`Buy and sell crate items for shards. ${data.listings.length} listed.`}
+          onPress={() => router.push('/market')}
           right={chevron}
         />
         <Divider />

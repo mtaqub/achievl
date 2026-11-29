@@ -92,4 +92,46 @@ export interface ArcadeData {
   quickOpen: boolean;
   /** Entitlement, set by the purchases service. */
   plus: boolean;
+
+  // ---- Banner pulls
+  tickets: number;
+  /** Relic id -> rank (copies pulled, capped). */
+  relics: Record<string, number>;
+  /** Pulls since the last five-star, and since the last four-star or better. */
+  pity5: number;
+  pity4: number;
+  /** The last five-star was not the featured one, so the next is promised to be. */
+  promised: boolean;
+  pulls: number;
+  sparks: number;
+  lastFreeTicket?: string;
+
+  // ---- Minigames
+  /** Day the play counts below belong to. */
+  playDay?: string;
+  playsToday: Record<string, number>;
+  bestScores: Record<string, number>;
+
+  // ---- Trading post
+  listings: Listing[];
+  sales: Sale[];
+  /** Day the list of bought house offers belongs to. */
+  marketDay?: string;
+  marketBought: string[];
+}
+
+/** One of the player's items up for sale. */
+export interface Listing {
+  drop: Drop;
+  price: number;
+  listedAt: number;
+}
+
+export interface Sale {
+  uid: string;
+  itemId: string;
+  foil: boolean;
+  price: number;
+  fee: number;
+  at: number;
 }

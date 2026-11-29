@@ -173,6 +173,18 @@ export function initialArcade(): ArcadeData {
     boxesOpened: 0,
     quickOpen: false,
     plus: false,
+    tickets: 10,
+    relics: {},
+    pity5: 0,
+    pity4: 0,
+    promised: false,
+    pulls: 0,
+    sparks: 0,
+    playsToday: {},
+    bestScores: {},
+    listings: [],
+    sales: [],
+    marketBought: [],
   };
 }
 
